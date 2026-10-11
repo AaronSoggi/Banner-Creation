@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero banner: Content variation tests</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;900&family=IBM+Plex+Mono:wght@400&display=swap">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/hero-banner.css">
+</head>
+<body>
+  <main class="page">
+
+    <header class="page__intro">
+      <h1 class="page__title">Content tests</h1>
+      <p class="page__text">Content comes from a CMS, which editors control. I've tested the banner against content that can challenge a layout, including long titles, long descriptions, missing fields and light photography</p>
+      <br>
+      <p class="page__text">Some fields are optional, so I tested the banner with the description and button missing. The spacing only applies when there's something before it, so a missing field doesn't leave an empty gap</p>
+      <nav class="page__nav" aria-label="Demo pages">
+        <a href="index.html">Back to main banner</a>
+      </nav>
+    </header>
+
+    <!-- One-word title -->
+    <div class="case">
+      <p class="case__name">One-word title</p>
+      <section class="hero" aria-labelledby="case-1-title">
+        <div class="hero__media">
+          <img class="hero__image" src="images/mountains.jpg" alt="">
+        </div>
+        <div class="hero__content">
+          <p class="hero__label">Patagonia</p>
+          <h2 class="hero__title" id="case-1-title">Glaciers</h2>
+          <p class="hero__description">Ten days between the ice fields</p>
+          <a class="hero__button" href="#">Book</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Three-line title with five-line description -->
+    <div class="case">
+      <p class="case__name">Three-line title, five-line description</p>
+      <section class="hero" aria-labelledby="case-2-title">
+        <div class="hero__media">
+          <img class="hero__image" src="images/mountains.jpg" alt="" loading="lazy">
+        </div>
+        <div class="hero__content">
+          <p class="hero__label">Southern Andes · Winter season</p>
+          <h2 class="hero__title" id="case-2-title">Lakes at the end of the road Lakes at the end of the road Lakes at the end of the road</h2>
+          <p class="hero__description">Ten days between the ice fields and the steppe, sleeping under granite towers. Guided crossings run October to March. Ten days between the ice fields and the steppe, sleeping under granite towers. Guided crossings run October to March. Ten days between the ice fields and the steppe.</p>
+          <a class="hero__button" href="#">Plan the route</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Long button label -->
+    <div class="case">
+      <p class="case__name">Long button label</p>
+      <section class="hero" aria-labelledby="case-3-title">
+        <div class="hero__media">
+          <img class="hero__image" src="images/mountains.jpg" alt="" loading="lazy">
+        </div>
+        <div class="hero__content">
+          <p class="hero__label">Patagonia</p>
+          <h2 class="hero__title" id="case-3-title">Lakes at the end of the road</h2>
+          <p class="hero__description">Ten days between the ice fields and the steppe, sleeping under granite towers.</p>
+          <a class="hero__button" href="#">Plan the route Plan the route Plan the route Plan the route Plan the route plan</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- No description -->
+    <div class="case">
+      <p class="case__name">No description</p>
+      <section class="hero" aria-labelledby="case-4-title">
+        <div class="hero__media">
+          <img class="hero__image" src="images/mountains.jpg" alt="" loading="lazy">
+        </div>
+        <div class="hero__content">
+          <p class="hero__label">Patagonia</p>
+          <h2 class="hero__title" id="case-4-title">Lakes at the end of the road</h2>
+          <a class="hero__button" href="#">Plan the route</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- No button -->
+    <div class="case">
+      <p class="case__name">No button</p>
+      <section class="hero" aria-labelledby="case-5-title">
+        <div class="hero__media">
+          <img class="hero__image" src="images/mountains.jpg" alt="" loading="lazy">
+        </div>
+        <div class="hero__content">
+          <p class="hero__label">Patagonia</p>
+          <h2 class="hero__title" id="case-5-title">Lakes at the end of the road</h2>
+          <p class="hero__description">Ten days between the ice fields and the steppe, sleeping under granite towers. Lakes at the end of the road</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- Title only -->
+    <div class="case">
+      <p class="case__name">Title only</p>
+      <section class="hero" aria-labelledby="case-6-title">
+        <div class="hero__media">
+          <img class="hero__image" src="images/mountains.jpg" alt="" loading="lazy">
+        </div>
+        <div class="hero__content">
+          <h2 class="hero__title" id="case-6-title">Lakes at the end of the road</h2>
+        </div>
+      </section>
+    </div>
+
+    <!-- A very long single word -->
+    <div class="case">
+      <p class="case__name">Very long single word</p>
+      <section class="hero" aria-labelledby="case-7-title">
+        <div class="hero__media">
+          <img class="hero__image" src="images/mountains.jpg" alt="" loading="lazy">
+        </div>
+        <div class="hero__content">
+          <p class="hero__label">Patagonia</p>
+          <h2 class="hero__title" id="case-7-title">Lakes at the end of the road Lakes at the end of the road</h2>
+          <p class="hero__description">Ten days between the ice fields and the steppeTen days between.</p>
+          <a class="hero__button" href="#">Visit</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Very light image, to check the text stays readable -->
+    <div class="case">
+      <p class="case__name">Very light image</p>
+      <section class="hero" aria-labelledby="case-8-title">
+        <div class="hero__media">
+          <img class="hero__image" src="images/light.jpg" alt="" loading="lazy">
+        </div>
+        <div class="hero__content">
+          <p class="hero__label">Patagonia</p>
+          <h2 class="hero__title" id="case-8-title">Lakes at the end of the road road</h2>
+          <p class="hero__description">Ten days between the ice fields and the steppeTen days between.Ten days between the ice fields and the steppeTen days between.</p>
+          <a class="hero__button" href="#">Plan the route</a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+</body>
+</html>

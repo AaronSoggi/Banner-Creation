@@ -1,0 +1,77 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f3ee;
+  color: #1b1613;
+  font-family: Archivo, system-ui, sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 80px;
+}
+
+@media (min-width: 640px) {
+  .page {
+    padding: 40px 24px 120px;
+  }
+}
+
+/* Once the viewport is wider than the content, the side padding isn't needed */
+@media (min-width: 1248px) {
+  .page {
+    padding-inline: 0;
+  }
+}
+
+.page__intro {
+  max-width: 62ch;
+  margin-bottom: 40px;
+}
+
+.page__title {
+  margin: 0 0 12px;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.page__text {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #4a423b;
+}
+
+.page__nav {
+  margin-top: 32px;
+  font-size: 15px;
+}
+
+.page__nav a {
+  color: #0f766e;
+}
+
+.case {
+  margin-top: 48px;
+}
+
+.case__name {
+  margin: 0 0 12px;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #877c72;
+}
